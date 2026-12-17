@@ -209,6 +209,8 @@ Here are four specific activities where Code0 assisted:
 **Live Application:** [https://quicktask-hw4v.netlify.app/](https://quicktask-hw4v.netlify.app/)
 
 <img width="925" height="1007" alt="image" src="https://github.com/user-attachments/assets/4f8ca169-b3a0-415a-8538-887ef417b314" />
+<img width="837" height="847" alt="image" src="https://github.com/user-attachments/assets/4eda5438-5042-492d-b7f0-b9462518c5ed" />
+
 
 
 ---
