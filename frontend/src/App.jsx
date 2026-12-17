@@ -3,7 +3,8 @@ import axios from 'axios'
 import { CheckCircle2, ClipboardList, Plus, Trash2 } from 'lucide-react'
 import './App.css'
 
-const API = 'http://localhost:5000/api/tasks'
+const API_ORIGIN = import.meta.env.DEV ? 'http://localhost:5000' : 'https://quicktask-koy6.onrender.com'
+const API = `${API_ORIGIN}/api/tasks`
 
 function App() {
   const [tasks, setTasks] = useState([])
