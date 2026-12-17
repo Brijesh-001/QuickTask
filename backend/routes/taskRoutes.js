@@ -40,7 +40,7 @@ router.put("/:id", async (req, res) => {
     const task = await Task.findByIdAndUpdate(
       req.params.id,
       { completed: req.body.completed },
-      { new: true, runValidators: true }
+      { returnDocument: "after", runValidators: true }
     );
 
     if (!task) {
